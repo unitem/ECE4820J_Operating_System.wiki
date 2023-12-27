@@ -1,7 +1,3 @@
----
-gitea: none
-include_toc: true
----
 
 # Introduction to Gitea
 
