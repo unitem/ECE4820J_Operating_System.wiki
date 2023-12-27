@@ -1,7 +1,4 @@
----
-gitea: none
-include_toc: true
----
+
 # Git Cheat Sheet
 This is a cheat sheet with common git commands. It is intended for you to have beside you while developing so you can quickly look up commands if you forget. It is not intended to be a guide or to teach you, thus it does not contain much explanation.
 
